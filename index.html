@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prismo3D.PT — Impressão 3D à medida</title>
+<meta name="description" content="Peças impressas em 3D personalizadas. Do ficheiro ao objeto na tua mão. Encomendas por email ou Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="images/logo-mark.png">
+</head>
+<body>
+
+<div class="bed-grid" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#top" class="logo">
+    <img src="images/logo-lockup.png" alt="Prismo3D — Bring ideas to life">
+  </a>
+  <nav class="nav-links">
+    <a href="#portfolio">Trabalhos</a>
+    <a href="#encomendas">Encomendas</a>
+    <a href="https://instagram.com/prismo3d.pt" target="_blank" rel="noopener" class="nav-ig">Instagram</a>
+  </nav>
+  <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <p class="eyebrow"><span class="dot"></span> Bring.Ideas.To.Life</p>
+    <h1>Peças impressas à<br>medida da tua ideia.</h1>
+    <p class="hero-sub">Do ficheiro 3D ao objeto na tua mão. Design, protótipos, decoração e peças personalizadas — impressas camada a camada numa Ender 3 V3 KE.</p>
+    <div class="hero-cta">
+      <a href="#portfolio" class="btn btn-primary">Ver trabalhos</a>
+      <a href="#encomendas" class="btn btn-ghost">Pedir orçamento</a>
+    </div>
+    <dl class="spec-strip">
+      <div><dt>Material</dt><dd>PLA · PETG · TPU</dd></div>
+      <div><dt>Camada</dt><dd>0.08–0.28 mm</dd></div>
+      <div><dt>Volume</dt><dd>220 × 220 × 240 mm</dd></div>
+      <div><dt>Cor</dt><dd>À escolha</dd></div>
+    </dl>
+  </section>
+
+  <div class="prism-divider" aria-hidden="true">
+    <svg viewBox="0 0 1000 160" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <line x1="0" y1="80" x2="430" y2="80" stroke="var(--border)" stroke-width="2" stroke-dasharray="2 6"/>
+      <polygon points="430,30 500,130 360,130" fill="var(--surface-2)" stroke="var(--accent)" stroke-width="1.5"/>
+      <line x1="500" y1="80" x2="555" y2="80" stroke="var(--accent)" stroke-width="2"/>
+      <path d="M555 80 L900 24" stroke="var(--tint-pale)" stroke-width="2.5" fill="none" opacity="0.9"/>
+      <path d="M555 80 L915 52" stroke="var(--tint-light)" stroke-width="2.5" fill="none" opacity="0.95"/>
+      <path d="M555 80 L925 80" stroke="var(--accent)" stroke-width="3" fill="none"/>
+      <path d="M555 80 L915 108" stroke="var(--tint-deep)" stroke-width="2.5" fill="none" opacity="0.95"/>
+      <path d="M555 80 L900 136" stroke="var(--tint-bronze)" stroke-width="2.5" fill="none" opacity="0.9"/>
+    </svg>
+  </div>
+
+  <section id="portfolio" class="portfolio">
+    <div class="section-head">
+      <p class="eyebrow">Os meus trabalhos</p>
+      <h2>O que sai da mesa de impressão</h2>
+      <p class="section-sub">Cada peça é impressa camada a camada, na Ender 3 V3 KE. Substitui estes cartões pelas tuas fotos reais — ver <code>README.md</code>.</p>
+    </div>
+    <div class="grid" id="portfolio-grid">
+      <!-- Cada .piece é um placeholder. Troca a imagem de fundo por uma foto real em /images -->
+      <article class="piece" style="--tint:var(--accent)">
+        <div class="piece-visual"><span class="piece-icon">◈</span></div>
+        <h3>Decoração</h3>
+        <p>Vasos, suportes e objetos para casa.</p>
+      </article>
+      <article class="piece" style="--tint:var(--tint-light)">
+        <div class="piece-visual"><span class="piece-icon">▲</span></div>
+        <h3>Miniaturas</h3>
+        <p>Figuras, terreno e peças de mesa.</p>
+      </article>
+      <article class="piece" style="--tint:var(--tint-bronze)">
+        <div class="piece-visual"><span class="piece-icon">⬡</span></div>
+        <h3>Utilitário</h3>
+        <p>Suportes, organizadores, ferramentas.</p>
+      </article>
+      <article class="piece" style="--tint:var(--tint-deep)">
+        <div class="piece-visual"><span class="piece-icon">✦</span></div>
+        <h3>Personalizado</h3>
+        <p>Nomes, logótipos, prendas únicas.</p>
+      </article>
+      <article class="piece" style="--tint:var(--tint-pale)">
+        <div class="piece-visual"><span class="piece-icon">◭</span></div>
+        <h3>Protótipos</h3>
+        <p>Peças funcionais e testes de encaixe.</p>
+      </article>
+      <article class="piece piece-more">
+        <div class="piece-visual"><span class="piece-icon">+</span></div>
+        <h3>A tua ideia</h3>
+        <p>Tens um ficheiro ou um esboço? Fala comigo.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="encomendas" class="orders">
+    <div class="section-head">
+      <p class="eyebrow">Contacto</p>
+      <h2>Fazer uma encomenda</h2>
+      <p class="section-sub">Preferes Instagram? Manda-me DM diretamente. Preferes email? Preenche o formulário — chega-me à caixa de entrada.</p>
+    </div>
+
+    <div class="orders-grid">
+      <a href="https://instagram.com/prismo3d.pt" target="_blank" rel="noopener" class="ig-card">
+        <span class="ig-icon">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+        </span>
+        <div>
+          <h3>Encomendar via Instagram</h3>
+          <p>@prismo3d.pt — envia-me uma mensagem diretamente.</p>
+        </div>
+        <span class="ig-arrow">→</span>
+      </a>
+
+      <form class="order-form" action="https://formsubmit.co/SUBSTITUIR_PELO_TEU_EMAIL@exemplo.com" method="POST">
+        <input type="hidden" name="_subject" value="Nova encomenda — Prismo3D.PT">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input id="nome" name="Nome" type="text" required>
+        </div>
+        <div class="field">
+          <label for="email">O teu email</label>
+          <input id="email" name="Email" type="email" required>
+        </div>
+        <div class="field">
+          <label for="descricao">Descreve a peça</label>
+          <textarea id="descricao" name="Descrição" rows="4" required placeholder="Tamanho aproximado, material, cor, quantidade, prazo..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Enviar pedido</button>
+        <p class="form-note">Envia-se diretamente para o meu email. Sem contas, sem spam.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="logo">
+      <img src="images/logo-lockup.png" alt="Prismo3D — Bring ideas to life">
+    </div>
+    <div class="footer-links">
+      <a href="https://instagram.com/prismo3d.pt" target="_blank" rel="noopener">Instagram</a>
+      <a href="#encomendas">Encomendas</a>
+      <a href="#portfolio">Trabalhos</a>
+    </div>
+  </div>
+  <p class="footer-fine">Impresso em Portugal, camada a camada. © <span id="year"></span> Prismo3D.PT</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
